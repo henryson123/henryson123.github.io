@@ -1,0 +1,118 @@
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  background: #fff;
+}
+
+.navbar-brand img {
+  border-radius: 8px;
+}
+
+/* Main background image section */
+.background-image {
+  background-size: cover;
+  background-position: center;
+  opacity: 0.5;
+}
+
+/* Grid columns */
+.col {
+  border: 1px solid #88f1d1;
+  text-align: center;
+  padding: 20px 0;
+  background: #f8f9fa;
+  margin-bottom: 10px;
+}
+
+/* Jumbotron */
+.p-5.text-center.bg-body-tertiary.mb-5 {
+  background: #e3f2fd;
+  border-radius: 16px;
+  margin-top: 30px;
+}
+
+.p-5.text-center.bg-body-tertiary.mb-5 h1 {
+  color: #027a83;
+  font-weight: bold;
+}
+
+.p-5.text-center.bg-body-tertiary.mb-5 h4 {
+  color: #027a83;
+}
+
+.p-5.text-center.bg-body-tertiary.mb-5 .btn-primary {
+  background: #00cbd9;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+}
+
+/* Card styles */
+.card {
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-title {
+  color: #027a83;
+  font-weight: 600;
+}
+
+.card-text {
+  color: #027a83;
+}
+
+.card .btn-primary {
+  background: #00cbd9;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 24px;
+}
+
+/* Footer */
+footer {
+  background: #f8f9fa;
+  color: #7fecf4;
+}
+
+footer .fw-bold {
+  color: #00cbd9;
+}
+
+footer a.text-reset {
+  color: #00cbd9;
+  text-decoration: none;
+}
+
+footer a.text-reset:hover {
+  text-decoration: underline;
+}
+
+.custon-footer {
+  background: linear-gradient(45deg, #0dedfd, #10f28c);
+  color: #fdfcfc;
+}
+
+/* Social icons */
+footer .fab {
+  font-size: 1.2rem;
+  margin-right: 8px;
+  color: #027a83;
+}
+
+footer .fab:hover {
+  color: #89fac7;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .col {
+    margin-bottom: 16px;
+  }
+  .p-5.text-center.bg-body-tertiary.mb-5 {
+    padding: 2rem 1rem;
+  }
+}
+    
